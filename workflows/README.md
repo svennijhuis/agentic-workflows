@@ -203,9 +203,9 @@ Changed from the source (house rules, applied to all four):
 
 ### Version lock
 
-The gh-aw setup action is pinned in [.github/aw/actions-lock.json](../.github/aw/actions-lock.json): `github/gh-aw-actions/setup@v0.93.4` at commit `40fb427c047bb9f77324054adeb574e04c9481aa`. Compile uses that SHA, so every lock file gets the same setup action.
+The gh-aw setup actions are pinned in [.github/aw/actions-lock.json](../.github/aw/actions-lock.json): `github/gh-aw-actions/setup@v1.4.8` and `github/gh-aw-actions/setup-cli@v1.4.8`, both at SHA `3162034b81412126be1fb1ad2d274b32b5b8eebd`. Compile uses that SHA, so every lock file gets the same setup actions.
 
-To update: pick the new tag, get its commit with `gh api repos/github/gh-aw-actions/git/ref/tags/<tag>` (for an annotated tag, follow `.object.sha` with `gh api repos/github/gh-aw-actions/git/tags/<sha>`), put version and sha in the file, then recompile.
+To update: pick the new tag and read `gh api repos/github/gh-aw-actions/git/ref/tags/<tag>`. For an annotated tag, `.object.sha` on that ref is the SHA compile writes. Put version and sha in the file, then recompile and keep the SHA compile leaves in the lock.
 
 ## agents-md-sync
 
