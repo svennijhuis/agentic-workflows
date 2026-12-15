@@ -1,5 +1,5 @@
 ---
-description: 'Skill to-tickets, local copy of mattpocock/skills/skills/engineering/to-tickets@4ae2317.'
+description: 'Skill to-tickets, local copy of mattpocock/skills/skills/engineering/to-tickets@5bcbabac.'
 ---
 
 # Skill: to-tickets
@@ -85,9 +85,9 @@ Do NOT close or modify any parent issue.
 
 <issue-template>
 
-### Parent
+### Parent (optional)
 
-A reference to the parent issue on the tracker (if the source was an existing issue, otherwise omit this section).
+The parent issue's title followed by its reference on the tracker.
 
 ### What to build
 
