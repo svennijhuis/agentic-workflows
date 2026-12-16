@@ -1,9 +1,14 @@
 {
   "entries": {
-    "github/gh-aw-actions/setup@v0.93.4": {
+    "github/gh-aw-actions/setup-cli@v1.4.8": {
+      "repo": "github/gh-aw-actions/setup-cli",
+      "version": "v1.4.8",
+      "sha": "3162034b81412126be1fb1ad2d274b32b5b8eebd"
+    },
+    "github/gh-aw-actions/setup@v1.4.8": {
       "repo": "github/gh-aw-actions/setup",
-      "version": "v0.93.4",
-      "sha": "40fb427c047bb9f77324054adeb574e04c9481aa"
+      "version": "v1.4.8",
+      "sha": "3162034b81412126be1fb1ad2d274b32b5b8eebd"
     }
   }
 }
